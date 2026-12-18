@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @debrajbiswal
-- 👀 I’m interested in full stack developement
+- 👀 I’m interested in Python full stack developement
 - 🌱 I’m currently learning Python,Sql
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me biswaldebraj77@gmail.com 
